@@ -37,8 +37,8 @@ Use versioned manifests and API adapters for synchronization. Local symlinks may
 
 ## Engine decision
 
-Engine selection follows a bounded prototype comparison across Godot, Unity, Unreal, and browser runtime candidates. Criteria include Android/web delivery, molecular rendering, data import, deterministic simulation, tooling, accessibility, CI automation, performance, and license terms.
+Godot 4.7.2 is the provisional prototype lead. Compatibility is the low-tier Android/browser baseline; Mobile is the higher-tier mobile path; Forward+ is the desktop studio path. Unity 6 + URP, Unreal 5 and browser runtime remain comparison candidates. Final selection follows physical-device benchmarks and the engine decision record in [docs/ENGINE_DECISION.md](ENGINE_DECISION.md).
 
 ## First vertical slice
 
-Parallel slices: one cell membrane with three mechanisms, and one compact automated factory cell. Both use deterministic replay, source-linked explanations, a shared player identity and versioned design artifacts.
+Parallel slices: one cell membrane with three mechanisms, and one compact automated factory cell. The factory-cell reference kernel and tests are implemented; both interactive 3D slices use deterministic replay, source-linked explanations, a shared player identity and versioned design artifacts.
