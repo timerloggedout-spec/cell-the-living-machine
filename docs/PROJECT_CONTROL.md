@@ -7,8 +7,8 @@
 
 ## Research plane
 
-- Reusable science research: [Research-Astute/molecular-biology-research](https://github.com/Research-Astute/molecular-biology-research) (private; 26-provider source registry and three mechanism dossiers seeded).
-- Canonical provider registry: [sources/registry.yaml](https://github.com/Research-Astute/molecular-biology-research/blob/main/sources/registry.yaml).
+- Reusable science research target: [Research-Astute/molecular-biology-research](https://github.com/Research-Astute/molecular-biology-research) (private repository provisioning workflow merged; run 46114028269 queued).
+- Current 26-provider candidate catalog: [MonoRepo DATA_SOURCES.yaml](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/DATA_SOURCES.yaml). Canonical Research Astute registry seeding follows verified repository creation.
 - Search aggregation: [search-astute-ly](https://github.com/search-astute-ly) (Enterprise account preservation and scientific-search service verification pending).
 
 ## Shared equipment and fabrication
