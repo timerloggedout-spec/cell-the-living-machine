@@ -1,10 +1,10 @@
 # License Decision
 
-**Current state:** private development repository; distribution license selection pending.
+**Current state:** public product publication is the project target; source and asset license selection remains pending.
 
-The repository provisioner created this repository as private. This file documents the licensing decision gate and carries informational status.
+Public repository visibility provides access to source and planning material. It does not grant additional copyright, redistribution, commercial-use or derivative-work permissions. This file records the licensing decision gate.
 
-Before public distribution, decide:
+Before assigning an open-source or commercial distribution license, decide:
 
 - Game source license.
 - Asset and original-art licensing.
