@@ -34,6 +34,10 @@ All modes share one central player identity and creator portfolio. Knowledge acc
 
 Both slices use the same project graph, player profile, design contracts, visual pipeline and independent QA.
 
+## Reference simulation and contracts
+
+The engine-neutral factory-cell reference kernel is implemented in [simulation/reference/factory_cell.py](simulation/reference/factory_cell.py). Its deterministic test suite is in [tests/test_factory_cell.py](tests/test_factory_cell.py), and [Reference Simulation Tests](.github/workflows/reference-simulation-tests.yml) runs on pull requests and main-branch pushes. The project also defines [the shared player profile](schemas/player-profile.schema.json), [engineering design artifact](schemas/design-artifact.schema.json) and [bill of materials](schemas/bill-of-materials.schema.json) contracts. The reference kernel supplies reproducible behavior for the future interactive engine implementation.
+
 ## Engineering-to-making
 
 The platform connects discovery and design to simulation, review, prototyping, fabrication, inspection and publication. External providers may support 3D printing, CNC, laser cutting, PCB fabrication, robotics, metrology and licensed specialist services. Paid services and external submissions require explicit user approval. Biological laboratory pathways use licensed professional and applicable biosafety/ethics review.
