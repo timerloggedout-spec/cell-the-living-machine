@@ -58,6 +58,10 @@ DCC-MCP Blender is a third-party adapter. The project uses typed tools and local
 
 MCP for Blender remains a secondary candidate. Its upstream README describes a socket server without authentication or encryption and arbitrary Python execution. Use localhost binding and safe mode when evaluating it.
 
+## CI validation
+
+The repository includes .github/workflows/blender-asset-validation.yml and tools/blender-mcp/validate_assets.py. The workflow uses a self-hosted runner labeled blender with Blender installed. It validates editable source scenes when Blender assets change and supports manual workflow dispatch. Register a trusted workstation or studio runner with the blender label before using this lane.
+
 ## Current connection status
 
 The repository profile and setup guide are committed. A live Blender MCP endpoint is a developer-workstation integration step; this ChatGPT session currently has no connected Blender MCP server.
