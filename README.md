@@ -65,7 +65,7 @@ See [Project Control](docs/PROJECT_CONTROL.md), [Architecture](docs/ARCHITECTURE
 
 ## Public development and licensing
 
-The product is intended for public development. The repository visibility transition runs through the owner-authorized GitHub Actions workflow. The distribution license remains a separate decision; public visibility alone grants no additional reuse rights. Third-party science data, assets and media retain their own attribution and terms.
+The product repository is public and developed in the open. The owner-authorized GitHub Actions promotion completed successfully in [run 46112664857](https://github.com/timerloggedout-spec/termux-monorepo/actions/runs/46112664857). The distribution license remains a separate decision; public visibility alone grants no additional reuse rights. Third-party science data, assets and media retain their own attribution and terms.
 
 ## Contributing
 
