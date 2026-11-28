@@ -1,5 +1,9 @@
 # Engine Evaluation
 
+## Provisional lead
+
+Godot 4.7.2 leads the first prototype because its Compatibility renderer targets older Android and web devices, with Mobile and Forward+ paths for higher tiers. The final selection remains gated by physical-device benchmarks. See [ENGINE_DECISION.md](ENGINE_DECISION.md).
+
 ## Candidates
 
 - Godot
