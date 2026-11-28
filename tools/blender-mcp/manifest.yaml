@@ -44,5 +44,7 @@ integration:
   repository_docs: docs/platform/VISUAL_PIPELINE_AND_BLENDER_MCP.md
   setup_guide: tools/blender-mcp/README.md
   asset_manifest: tools/blender-mcp/manifest.yaml
-  ci_validation: planned
+  ci_validation: .github/workflows/blender-asset-validation.yml
+  validation_script: tools/blender-mcp/validate_assets.py
+  runner_requirement: self-hosted_blender_label
   artifact_formats: [blend, glb, gltf, usd, usdz]
