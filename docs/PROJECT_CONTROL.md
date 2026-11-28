@@ -1,6 +1,9 @@
 # Project Control
 
-**Stable project ID:** `project:cell-the-living-machine`
+**Stable project ID:** `project:cell-the-living-machine`  
+**Repository ID:** `1475194740`  
+**Visibility:** private  
+**Default branch:** `main`
 
 ## Canonical MonoRepo records
 
@@ -11,6 +14,10 @@
 - Data source catalog: [`DATA_SOURCES.yaml`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/DATA_SOURCES.yaml)
 - iJEP Studio inventory: [`ijep-studio-channel-inventory.json`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/research/ijep-studio-channel-inventory.json)
 - Proposal: [`MANIFEST.md`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/MANIFEST.md)
+
+## Provisioning evidence
+
+See [PROVISIONING.md](../PROVISIONING.md) for the workflow run and repository identity receipt.
 
 ## Cross-repository rules
 
