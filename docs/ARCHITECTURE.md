@@ -4,7 +4,7 @@
 
 ### A — Game product repository
 
-Owns the playable product: simulation runtime, game-specific content, assets, builds, tests, and releases.
+Owns the playable product: shared player profile integration, biological and industrial simulation runtime, game-specific content, creator tools, assets, builds, tests and releases.
 
 ### B — Termux MonoRepo control plane
 
@@ -26,12 +26,14 @@ Use versioned manifests and API adapters for synchronization. Local symlinks may
 
 1. **Content graph** — biological entities, relationships, source records, and evidence classes.
 2. **Scientific data adapters** — retrieve and normalize upstream records.
-3. **Simulation kernel** — deterministic state transitions, parameters, constraints, and event scheduling.
-4. **Scenario engine** — objectives, perturbations, resources, uncertainty, and replay.
-5. **Molecular visualization** — structures, conformational states, interactions, and annotations.
-6. **Lens presentation** — Field, Mechanism, Quantitative, Structural, and Research views.
-7. **Accessibility layer** — captions, text equivalents, motion controls, input flexibility, and information-density controls.
-8. **Provenance and QA** — claim traceability, asset rights, deterministic fixtures, science review, and independent verification.
+3. **Simulation kernel** — deterministic biological and physical state transitions, parameters, constraints and event scheduling.
+4. **Engineering systems** — CAD/CAE-linked concepts, factory automation, logistics, robotics, production planning, digital twins and quality systems.
+5. **Player identity** — one portable player profile across game types, modes, projects and creator portfolio.
+6. **Scenario engine** — objectives, perturbations, resources, uncertainty, and replay.
+7. **Molecular visualization** — structures, conformational states, interactions, and annotations.
+8. **Lens presentation** — Field, Mechanism, Quantitative, Structural, and Research views.
+9. **Accessibility layer** — captions, text equivalents, motion controls, input flexibility, and information-density controls.
+10. **Provenance and QA** — claim traceability, asset rights, deterministic fixtures, science review, and independent verification.
 
 ## Engine decision
 
@@ -39,4 +41,4 @@ Engine selection follows a bounded prototype comparison across Godot, Unity, Unr
 
 ## First vertical slice
 
-One cell membrane, three mechanisms, two scenario types (guided and sandbox), deterministic replay, and source-linked explanations.
+Parallel slices: one cell membrane with three mechanisms, and one compact automated factory cell. Both use deterministic replay, source-linked explanations, a shared player identity and versioned design artifacts.
