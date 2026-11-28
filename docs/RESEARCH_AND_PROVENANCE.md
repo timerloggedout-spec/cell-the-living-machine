@@ -2,13 +2,13 @@
 
 ## Research planes
 
-- Research Astute — reusable references and curated research artifacts, subject to source rights and license review.
+- [Research Astute — molecular-biology-research](https://github.com/Research-Astute/molecular-biology-research) — reusable references, 26-provider source registry, mechanism dossiers, and curated research artifacts.
 - Search Astutely — search execution, normalized result sets, source snapshots, deduplication, and query lineage; endpoint and connector verification remains active.
 - Scientific authorities — canonical data providers indexed by stable accessions and versioned snapshots.
 
 ## Database coverage
 
-MonoRepo maintains the initial 26-source candidate catalog at `docs/proposals/active/cell-the-living-machine/DATA_SOURCES.yaml` in the control-plane repository.
+The reusable 26-provider registry lives at [Research-Astute/molecular-biology-research/sources/registry.yaml](https://github.com/Research-Astute/molecular-biology-research/blob/main/sources/registry.yaml). MonoRepo maintains the project-specific source snapshot at `docs/proposals/active/cell-the-living-machine/DATA_SOURCES.yaml`.
 
 Coverage includes:
 
