@@ -5,6 +5,11 @@
 **Visibility:** private  
 **Default branch:** `main`
 
+## Research plane
+
+- Reusable science research: [Research-Astute/molecular-biology-research](https://github.com/Research-Astute/molecular-biology-research) (private; curated record population in progress).
+- Search aggregation: [search-astute-ly](https://github.com/search-astute-ly) (Enterprise account preservation and scientific-search service verification pending).
+
 ## Canonical MonoRepo records
 
 - Scope profile: [`.config/llm_map/profiles/projects/cell-the-living-machine.json`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/.config/llm_map/profiles/projects/cell-the-living-machine.json)
