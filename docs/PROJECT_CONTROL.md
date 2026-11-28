@@ -1,0 +1,17 @@
+# Project Control
+
+**Stable project ID:** `project:cell-the-living-machine`
+
+## Canonical MonoRepo records
+
+- Scope profile: [`.config/llm_map/profiles/projects/cell-the-living-machine.json`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/.config/llm_map/profiles/projects/cell-the-living-machine.json)
+- Project manifest: [`ops/projects/manifests/cell-the-living-machine.yaml`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/projects/manifests/cell-the-living-machine.yaml)
+- Project registry: [`ops/projects/registry.yaml`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/projects/registry.yaml)
+- Research map: [`RESEARCH_MAP.yaml`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/RESEARCH_MAP.yaml)
+- Data source catalog: [`DATA_SOURCES.yaml`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/DATA_SOURCES.yaml)
+- iJEP Studio inventory: [`ijep-studio-channel-inventory.json`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/research/ijep-studio-channel-inventory.json)
+- Proposal: [`MANIFEST.md`](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/MANIFEST.md)
+
+## Cross-repository rules
+
+Use the stable project ID in issues, commits, source records, and releases. Keep project scope in the MonoRepo profile and product implementation in this repository. Link source accessions and manifest revisions across boundaries.
