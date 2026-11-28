@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/timerloggedout-spec/cell-the-living-machine/blob/main/schemas/design-artifact.schema.json",
+  "title": "Versioned Engineering Design Artifact",
+  "type": "object",
+  "required": ["artifact_id", "project_id", "author_player_id", "revision", "design_type", "units", "components", "validation_state", "visibility"],
+  "properties": {
+    "artifact_id": {"type": "string"},
+    "project_id": {"const": "project:cell-the-living-machine"},
+    "author_player_id": {"type": "string"},
+    "revision": {"type": "integer", "minimum": 1},
+    "design_type": {"enum": ["factory_layout", "machine_assembly", "biological_model", "circuit", "robotics", "prototype"]},
+    "units": {"type": "string"},
+    "components": {"type": "array", "items": {"type": "object"}},
+    "geometry_refs": {"type": "array", "items": {"type": "string"}},
+    "bom_ref": {"type": "string"},
+    "constraints": {"type": "array", "items": {"type": "string"}},
+    "simulation_refs": {"type": "array", "items": {"type": "string"}},
+    "validation_state": {"enum": ["draft", "simulated", "review_required", "approved_for_prototype", "superseded"]},
+    "visibility": {"enum": ["private", "team", "public"]},
+    "rights_ref": {"type": "string"},
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}
