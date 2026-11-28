@@ -11,6 +11,11 @@
 - Canonical provider registry: [sources/registry.yaml](https://github.com/Research-Astute/molecular-biology-research/blob/main/sources/registry.yaml).
 - Search aggregation: [search-astute-ly](https://github.com/search-astute-ly) (Enterprise account preservation and scientific-search service verification pending).
 
+## Shared equipment and fabrication
+
+- Shared equipment registry: [ops/equipment/registry.yaml](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/equipment/registry.yaml) — cross-project and grant-funded asset capabilities, reservations, qualification, maintenance and cost allocation.
+- Fabrication provider registry: [ops/fabrication/registry.yaml](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/fabrication/registry.yaml) — verified provider capabilities, terms, quote pathways and approval controls.
+
 ## Audience and challenge opportunities
 
 - [Audience and opportunity map](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/AUDIENCE_AND_OPPORTUNITY_MAP.yaml) links player/specialist segments, challenge profiles, game jams, hackathons, science education, visualization, research-data, AI/ML, accessibility, and open-source opportunities to the existing challenge coordinator.
