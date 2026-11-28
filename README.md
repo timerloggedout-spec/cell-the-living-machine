@@ -65,7 +65,7 @@ Project-linked pathways include AMD AI Academy and ROCm certification, AMD GPUOp
 - [Search Astutely](https://github.com/search-astute-ly): search aggregation and result lineage; scientific endpoint verification remains active.
 - Scientific databases remain canonical upstream authorities.
 
-See [Project Control](docs/PROJECT_CONTROL.md), [Architecture](docs/ARCHITECTURE.md), [Engineering and Making](docs/platform/ENGINEERING_AND_MAKE.md), [Player Profile](docs/platform/PLAYER_PROFILE_PLATFORM.md), [Hardware and Rendering](docs/platform/HARDWARE_AND_RENDERING.md), [Blender MCP Pipeline](docs/platform/VISUAL_PIPELINE_AND_BLENDER_MCP.md), [Blender MCP setup](tools/blender-mcp/README.md), [Blender Production Skill](.agents/skills/blender-production/SKILL.md), and [Academy Pathways](docs/platform/ACADEMY_AND_CERTIFICATION_PATHWAYS.md).
+See [Project Control](docs/PROJECT_CONTROL.md), [Architecture](docs/ARCHITECTURE.md), [Engine Evaluation](docs/ENGINE_DECISION.md), [Engineering and Making](docs/platform/ENGINEERING_AND_MAKE.md), [Player Profile](docs/platform/PLAYER_PROFILE_PLATFORM.md), [Hardware and Rendering](docs/platform/HARDWARE_AND_RENDERING.md), [Blender MCP Pipeline](docs/platform/VISUAL_PIPELINE_AND_BLENDER_MCP.md), [Blender MCP setup](tools/blender-mcp/README.md), [Blender Production Skill](.agents/skills/blender-production/SKILL.md), and [Academy Pathways](docs/platform/ACADEMY_AND_CERTIFICATION_PATHWAYS.md).
 
 ## Public development and licensing
 
