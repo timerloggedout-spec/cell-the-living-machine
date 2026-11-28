@@ -64,3 +64,18 @@ A production package carries source design revision, geometry checksum, dimensio
 6. Add a reviewed pathway to a harmless physical prototype, such as a simple 3D-printed fixture or enclosure.
 
 The biological membrane slice remains a parallel science vertical slice. Both slices use the same player profile, project graph, engineering design contracts, visual pipeline and QA architecture.
+
+
+## Laboratory and external service mapping
+
+The service directory separates digital design, physical fabrication, molecular design/synthesis, molecular quality/analysis, protein/cell services, and equipment/facility services. The shared category map and candidate provider records live in the MonoRepo:
+
+- [Service category map](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/fabrication/service-category-map.yaml)
+- [Provider candidate map](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/fabrication/provider-candidates.yaml)
+- [Approved provider registry](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/fabrication/registry.yaml)
+
+Initial gene-synthesis discovery candidates include IDT, GENEWIZ/Azenta, Thermo Fisher GeneArt and GenScript. These are candidate records pending identity, current service capability, terms, jurisdiction, institutional eligibility and provider screening review. Paid quotes and orders require explicit user authorization.
+
+Cambrian Genomics is retained as a historical inspiration for automated DNA laser printing and laboratory-scale production. Current company data lists it as out of business, so it is a historical concept reference rather than a live provider. The project models the capability class and routes real work through verified, currently operating providers.
+
+Biological services use provider-specific sequence screening, institution and purpose checks, applicable biosafety/ethics review, licensed professional oversight and a human-approved engagement. The game supports safe conceptual design and simulation while preserving a separate professional service boundary.
