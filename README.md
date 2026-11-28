@@ -56,7 +56,7 @@ The first slice demonstrates deterministic state changes, source-linked explanat
 |---|---|---|
 | A — Product | This repository | Game code, assets, runtime, builds, tests, releases |
 | B — Developer control | [Termux MonoRepo](https://github.com/timerloggedout-spec/termux-monorepo) | Project profile, lanes, specialists, tools, CI, QA, orchestration |
-| C1 — Reusable research | [Research Astute](https://github.com/NDuma/ResearchAstute) | Curated research references and reusable knowledge artifacts |
+| C1 — Reusable research | [Research Astute](https://github.com/Research-Astute/molecular-biology-research) | Curated research references and reusable knowledge artifacts |
 | C2 — Search aggregation | [Search Astutely](https://github.com/search-astute-ly) | Search runs, normalized results, source snapshots, query lineage |
 | C3 — Scientific authorities | External databases | Canonical structures, sequences, annotations, pathways, molecules, literature |
 
