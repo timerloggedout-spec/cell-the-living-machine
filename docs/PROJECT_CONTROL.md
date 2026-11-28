@@ -7,7 +7,8 @@
 
 ## Research plane
 
-- Reusable science research: [Research-Astute/molecular-biology-research](https://github.com/Research-Astute/molecular-biology-research) (private; curated record population in progress).
+- Reusable science research: [Research-Astute/molecular-biology-research](https://github.com/Research-Astute/molecular-biology-research) (private; 26-provider source registry and three mechanism dossiers seeded).
+- Canonical provider registry: [sources/registry.yaml](https://github.com/Research-Astute/molecular-biology-research/blob/main/sources/registry.yaml).
 - Search aggregation: [search-astute-ly](https://github.com/search-astute-ly) (Enterprise account preservation and scientific-search service verification pending).
 
 ## Canonical MonoRepo records
