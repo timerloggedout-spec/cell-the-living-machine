@@ -62,6 +62,7 @@ class FactoryCell:
     total_processed: int = 0
     energy_consumed: int = 0
     downtime_ticks: int = 0
+    power_starved: bool = False
 
     def load(self, items: Iterable[Workpiece]) -> None:
         incoming = list(items)
@@ -86,6 +87,7 @@ class FactoryCell:
             raise ValueError("power_units must be non-negative")
 
         remaining_power = power_units
+        self.power_starved = False
         moved = 0
         processed_this_tick = 0
 
@@ -122,8 +124,10 @@ class FactoryCell:
                     processed_this_tick = 1
                     self.processor_item = None
             else:
+                self.power_starved = True
                 self.downtime_ticks += 1
         elif self.work_in_progress > 0 and moved == 0:
+            self.power_starved = True
             self.downtime_ticks += 1
 
         self.tick += 1
@@ -145,6 +149,8 @@ class FactoryCell:
         )
 
     def bottleneck(self) -> str:
+        if self.power_starved:
+            return "power"
         if self.processor_item is not None or self.transport_queue:
             return "processing"
         if self.input_queue:
@@ -163,6 +169,7 @@ class FactoryCell:
             "work_in_progress": self.work_in_progress,
             "energy_consumed": self.energy_consumed,
             "downtime_ticks": self.downtime_ticks,
+            "power_starved": self.power_starved,
             "throughput_per_tick": (
                 len(self.passed_items) / self.tick if self.tick else 0.0
             ),
@@ -192,6 +199,7 @@ class FactoryCell:
                 self.processor_item.item_id if self.processor_item else None
             ),
             "processor_ticks_remaining": self.processor_ticks_remaining,
+            "power_starved": self.power_starved,
             "passed_items": [item.item_id for item in self.passed_items],
             "rejected_items": [item.item_id for item in self.rejected_items],
             "metrics": self.metrics(),
