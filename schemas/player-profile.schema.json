@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/timerloggedout-spec/cell-the-living-machine/blob/main/schemas/player-profile.schema.json",
+  "title": "Cross-Game Player Profile",
+  "type": "object",
+  "required": ["player_id", "profile_revision", "public_handle", "game_profiles", "capability_profile", "consent"],
+  "properties": {
+    "player_id": {"type": "string", "pattern": "^player:[a-zA-Z0-9._-]+$"},
+    "profile_revision": {"type": "integer", "minimum": 1},
+    "public_handle": {"type": "string", "minLength": 1, "maxLength": 48},
+    "avatar_ref": {"type": "string"},
+    "capability_profile": {
+      "type": "object",
+      "properties": {
+        "knowledge_lenses": {"type": "array", "items": {"enum": ["field", "mechanism", "quantitative", "structural", "research"]}},
+        "challenge_profiles": {"type": "array", "items": {"type": "string"}},
+        "accessibility": {"type": "object"},
+        "control_preferences": {"type": "object"}
+      },
+      "additionalProperties": false
+    },
+    "game_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["game_id", "save_namespace"],
+        "properties": {
+          "game_id": {"type": "string"},
+          "save_namespace": {"type": "string"},
+          "progression_ref": {"type": "string"},
+          "last_played_at": {"type": "string", "format": "date-time"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "portfolio_refs": {"type": "array", "items": {"type": "string"}},
+    "team_refs": {"type": "array", "items": {"type": "string"}},
+    "skills_evidence_refs": {"type": "array", "items": {"type": "string"}},
+    "consent": {
+      "type": "object",
+      "required": ["public_profile", "portfolio_sharing", "telemetry"],
+      "properties": {
+        "public_profile": {"type": "boolean"},
+        "portfolio_sharing": {"type": "boolean"},
+        "telemetry": {"type": "boolean"},
+        "external_service_requests": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,42 @@
+name: Reference Simulation Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "simulation/**"
+      - "tests/**"
+      - "schemas/**"
+      - ".github/workflows/reference-simulation-tests.yml"
+
+permissions: {}
+
+jobs:
+  test-reference-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Verify Python runtime
+        run: python3 --version
+
+      - name: Run deterministic simulation tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Validate JSON schema files
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          files = sorted(Path("schemas").glob("*.schema.json"))
+          if not files:
+              raise SystemExit("No JSON schemas found")
+          for path in files:
+              json.loads(path.read_text(encoding="utf-8"))
+              print(f"VALID {path}")
+          PY

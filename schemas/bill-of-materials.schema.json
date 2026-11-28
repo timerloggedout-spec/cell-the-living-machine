@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/timerloggedout-spec/cell-the-living-machine/blob/main/schemas/bill-of-materials.schema.json",
+  "title": "Bill of Materials",
+  "type": "object",
+  "required": ["bom_id", "artifact_id", "revision", "items", "approval_state"],
+  "properties": {
+    "bom_id": {"type": "string"},
+    "artifact_id": {"type": "string"},
+    "revision": {"type": "integer", "minimum": 1},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["part_id", "description", "quantity", "unit"],
+        "properties": {
+          "part_id": {"type": "string"},
+          "description": {"type": "string"},
+          "quantity": {"type": "number", "exclusiveMinimum": 0},
+          "unit": {"type": "string"},
+          "material": {"type": "string"},
+          "process": {"type": "string"},
+          "provider_ref": {"type": "string"},
+          "estimated_cost": {"type": "number", "minimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
+    "approval_state": {"enum": ["draft", "engineering_review", "approved_for_quote", "approved_for_order", "superseded"]},
+    "terms_ref": {"type": "string"}
+  },
+  "additionalProperties": false
+}
