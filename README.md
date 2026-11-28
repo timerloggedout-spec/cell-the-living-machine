@@ -1,81 +1,72 @@
 # CELL: THE LIVING MACHINE
 
 **Project ID:** `project:cell-the-living-machine`  
+**Product:** Science, engineering and real-world creation platform  
 **Repository:** `timerloggedout-spec/cell-the-living-machine`  
-**State:** planning / private prototype workspace  
-**Default branch:** `main`
+**Current branch:** `main`
 
-## High concept
+## Vision
 
-Explore, operate, protect, and understand living systems by interacting with the molecular machines and cellular networks that sustain them. Begin with a single cell membrane; connect molecular mechanisms to cellular behavior, tissue context, and organism-level outcomes.
+Explore, engineer, automate, manufacture, protect and understand living and physical systems. The product connects molecular biology, cellular simulation, industrial automation, engineering design, digital twins, robotics, fabrication and professional production pathways.
 
-## Game identity
+A player can start with an intuitive exploration, build mechanistic understanding, design a system, simulate it, validate the result, and develop a reviewed path toward a physical prototype or professional service.
 
-A hybrid of:
+## Modes
 
-- **Simulation** — stateful molecular and cellular systems.
-- **Systems strategy** — energy, gradients, transport capacity, and repair resources.
-- **Exploration** — discover structures, pathways, mechanisms, and interactions.
-- **Puzzle** — solve constrained mechanistic scenarios.
-- **Educational play** — connect actions to source-backed explanations.
-- **RPG progression** — earn tools and research capabilities through demonstrated mastery.
-
-## Core loop
-
-Observe → hypothesize → manipulate → simulate → interpret → improve.
-
-## World scales
-
-Molecular → membrane → organelle → cellular → tissue → organism.
-
-## Knowledge access
-
-One shared knowledge graph powers five explanatory lenses:
-
-1. **Field** — intuitive overview and visual orientation.
-2. **Mechanism** — causal sequence and state transitions.
-3. **Quantitative** — kinetics, gradients, thermodynamics, and equations.
-4. **Structural** — structures, chains, domains, residues, and confidence.
-5. **Research** — papers, methods, uncertainty, and competing models.
-
-Knowledge access is ubiquitous. Challenge profiles tune constraints and scenario complexity independently from explanatory depth. Progression follows curiosity and demonstrated mastery rather than age.
-
-## First vertical slice
-
-A single-cell membrane with three complementary mechanisms:
-
-- Sodium-potassium pump — active transport, ATP use, ion gradients, membrane potential.
-- Aquaporin — selective water transport, osmotic gradients, permeability.
-- ATP synthase — proton motive force, rotary catalysis, energy conversion.
-
-The first slice demonstrates deterministic state changes, source-linked explanations, and replayable scenarios.
-
-## A + B + C architecture
-
-| Plane | Owner | Responsibility |
+| Mode | Player experience | Outputs |
 |---|---|---|
-| A — Product | This repository | Game code, assets, runtime, builds, tests, releases |
-| B — Developer control | [Termux MonoRepo](https://github.com/timerloggedout-spec/termux-monorepo) | Project profile, lanes, specialists, tools, CI, QA, orchestration |
-| C1 — Reusable research | [Research Astute](https://github.com/Research-Astute/molecular-biology-research) | Curated research references and reusable knowledge artifacts |
-| C2 — Search aggregation | [Search Astutely](https://github.com/search-astute-ly) | Search runs, normalized results, source snapshots, query lineage |
-| C3 — Scientific authorities | External databases | Canonical structures, sequences, annotations, pathways, molecules, literature |
+| Exploration | Discover systems, inspect components and experiment freely | Observations, hypotheses, maps |
+| Arcade / Challenge | Solve focused tasks with clear constraints and replay | Tested solutions and performance traces |
+| Engineering Studio | Design components, circuits, machines and biological systems | Versioned designs, schematics and simulations |
+| Factory / Automation | Build production lines, logistics, control loops and quality checks | Process graphs and optimized production plans |
+| Research Lab | Investigate evidence and compare hypotheses | Research dossiers and reproducible experiments |
+| Simulation / Digital Twin | Test designs against biological or physical models | Scenario reports and validation evidence |
+| Collaboration | Share designs, join teams and review contributions | Shared workspaces and contribution lineage |
+| Production / Marketplace | Route reviewed concepts to fabrication and professional services | Quote-ready production packages |
 
-Cross-repository integration uses stable project IDs, versioned manifests, canonical source accessions, and API adapters. Local symlinks serve as optional workspace conveniences.
+All modes share one central player identity and creator portfolio. Knowledge access is ubiquitous; explanatory lenses and challenge profiles adjust presentation and scenario structure independently.
 
-## Science and rights policy
+## Two first vertical slices
 
-Every scientific claim and external asset carries provenance. Experimental structures, curated annotations, computational predictions, educational representations, and gameplay abstractions retain distinct evidence labels. iJEP Studio is the initial topic and visual-reference seed; asset reuse follows the applicable license and permission record.
+**Biological membrane:** one cell membrane with the sodium-potassium pump, aquaporin and ATP synthase. Gameplay links molecular mechanisms to transport, gradients, energy and membrane behavior.
 
-## Project control
+**Industrial factory cell:** input storage, transport, processing machine, power, sensor and output inspection. Gameplay teaches throughput, work-in-progress, bottlenecks, energy, yield and downtime. The player exports a versioned factory graph and bill of materials.
 
-The canonical scope profile, game manifest, registry, research map, 26-source database catalog, and 125-item iJEP inventory are maintained in MonoRepo.
+Both slices use the same project graph, player profile, design contracts, visual pipeline and independent QA.
 
-See [Project Control](docs/PROJECT_CONTROL.md) for canonical links.
+## Engineering-to-making
 
-## Current decisions
+The platform connects discovery and design to simulation, review, prototyping, fabrication, inspection and publication. External providers may support 3D printing, CNC, laser cutting, PCB fabrication, robotics, metrology and licensed specialist services. Paid services and external submissions require explicit user approval. Biological laboratory pathways use licensed professional and applicable biosafety/ethics review.
 
-- Repository visibility: private.
-- Engine: selection pending prototype comparison.
-- Initial organism and cell type: selection pending.
-- Distribution license: selection pending.
-- Science review and accessibility gates: required.
+Our internal equipment registry models shared laboratories and automation assets across projects and grants, including reservations, qualifications, calibration, maintenance, cost allocation and audit lineage.
+
+## Shared player profile
+
+One stable player identity spans every game type and mode. Each game retains its own save data and progression while the central profile manages identity, accessibility preferences, portfolio, skills, teams, consent and cross-game discovery. Private project and equipment access remain separately authorized.
+
+## Visual production and hardware
+
+Blender is the high-fidelity authoring, scientific visualization, animation and offline-rendering tool. DCC-MCP Blender is the preferred typed-tool candidate, with a reviewed local setup and asset-validation pipeline. OpenUSD and glTF provide interchange paths.
+
+Low-tier Android and browser delivery are first-class targets. The project compares Compatibility/Mobile rendering paths on physical devices and scales geometry, materials, texture, effects and simulation detail by device capability. High-fidelity desktop and studio rendering remain available as separate tiers.
+
+## Learning and credentials
+
+Project-linked pathways include AMD AI Academy and ROCm certification, AMD GPUOpen, NVIDIA Deep Learning Institute, OpenUSD, Omniverse, Isaac/Physical AI and GPU programming. Vendor-issued credentials retain their official issuer and verification status; game achievements remain separate.
+
+## Research and control
+
+- [Research Astute](https://github.com/Research-Astute/molecular-biology-research): reusable scientific research and source registry.
+- [Termux MonoRepo](https://github.com/timerloggedout-spec/termux-monorepo): project profile, development lanes, tool profiles, workflows, QA and orchestration.
+- [Search Astutely](https://github.com/search-astute-ly): search aggregation and result lineage; scientific endpoint verification remains active.
+- Scientific databases remain canonical upstream authorities.
+
+See [Project Control](docs/PROJECT_CONTROL.md), [Architecture](docs/ARCHITECTURE.md), [Engineering and Making](docs/platform/ENGINEERING_AND_MAKE.md), [Player Profile](docs/platform/PLAYER_PROFILE_PLATFORM.md), [Hardware and Rendering](docs/platform/HARDWARE_AND_RENDERING.md), [Blender MCP Pipeline](docs/platform/VISUAL_PIPELINE_AND_BLENDER_MCP.md), and [Academy Pathways](docs/platform/ACADEMY_AND_CERTIFICATION_PATHWAYS.md).
+
+## Public development and licensing
+
+The product is intended for public development. The repository visibility transition runs through the owner-authorized GitHub Actions workflow. The distribution license remains a separate decision; public visibility alone grants no additional reuse rights. Third-party science data, assets and media retain their own attribution and terms.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Use focused pull requests, source-linked scientific claims, asset provenance, deterministic scenario tests and independent QA.
