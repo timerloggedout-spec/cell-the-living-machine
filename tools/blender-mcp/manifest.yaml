@@ -1,0 +1,48 @@
+schema: blender-mcp-profile/v1
+profile_id: tool:blender-mcp-primary
+status: pinned_candidate
+purpose: 3d_asset_authoring_scientific_visualization_animation_and_rendering
+primary:
+  id: dcc-mcp-blender
+  repository: dcc-mcp/dcc-mcp-blender
+  release: v0.2.30
+  source_commit: 5a9d7d489ebf0d6af5c5e3166453eeee5a7fce66
+  release_url: https://github.com/dcc-mcp/dcc-mcp-blender/releases/tag/v0.2.30
+  pypi_package: dcc-mcp-blender==0.2.30
+  wheel_sha256: 2b0b3cd491e139fd7c01cd7859bb8155a7e7115e05c76b1f306db0856f285d4e
+  blender_targets: [4.5_LTS, 5.2]
+  transport: streamable_http
+  cli: dcc-mcp-cli
+  status: candidate_pinned
+  verification: local_install_and_live_session_smoke_pending
+  capabilities:
+    - scene_inspection
+    - scene_creation_and_editing
+    - mesh_and_uv_operations
+    - materials_and_shader_nodes
+    - rigging_and_animation
+    - gltf_usd_alembic_interchange
+    - rendering_and_capture
+    - scene_validation
+    - asset_build_manifests
+  security:
+    default_bind: loopback
+    network_exposure: owner_review_required
+    typed_tools_preferred: true
+    raw_script_execution: separate_explicit_review
+secondary:
+  id: mcp-for-blender
+  repository: ahujasid/mcp-for-blender
+  release_channel: PyPI_mcp-for-blender
+  status: secondary_candidate
+  security:
+    localhost_only: true
+    safe_mode: required
+    socket_authentication: absent
+    socket_encryption: absent
+integration:
+  repository_docs: docs/platform/VISUAL_PIPELINE_AND_BLENDER_MCP.md
+  setup_guide: tools/blender-mcp/README.md
+  asset_manifest: tools/blender-mcp/manifest.yaml
+  ci_validation: planned
+  artifact_formats: [blend, glb, gltf, usd, usdz]
