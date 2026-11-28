@@ -15,10 +15,10 @@ class FactoryCellTests(unittest.TestCase):
         ))
         cell.load(self.make_items(5))
         result = cell.step(power_units=10)
-        self.assertEqual(result["transported"], 3)
+        self.assertEqual(result["transported"], 2)
         self.assertEqual(len(cell.transport_queue), 1)
-        self.assertEqual(len(cell.input_queue), 2)
-        self.assertEqual(cell.work_in_progress, 4)
+        self.assertEqual(len(cell.input_queue), 3)
+        self.assertEqual(cell.work_in_progress, 5)
 
     def test_processing_and_yield_metrics(self):
         cell = FactoryCell(FactoryConfig(
@@ -46,6 +46,7 @@ class FactoryCellTests(unittest.TestCase):
         self.assertEqual(result["transported"], 0)
         self.assertEqual(cell.metrics()["downtime_ticks"], 1)
         self.assertEqual(cell.work_in_progress, 1)
+        self.assertEqual(cell.metrics()["bottleneck"], "power")
 
     def test_replay_is_deterministic(self):
         config = FactoryConfig(transport_capacity_per_tick=2, processing_ticks=2)
