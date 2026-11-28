@@ -2,7 +2,7 @@
 
 **Current state:** private development repository; distribution license selection pending.
 
-The repository provisioner created this repository as private. This file records the licensing decision gate; it is not a license grant.
+The repository provisioner created this repository as private. This file documents the licensing decision gate and carries informational status.
 
 Before public distribution, decide:
 
