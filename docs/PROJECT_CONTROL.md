@@ -16,6 +16,10 @@
 - Shared equipment registry: [ops/equipment/registry.yaml](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/equipment/registry.yaml) — cross-project and grant-funded asset capabilities, reservations, qualification, maintenance and cost allocation.
 - Fabrication provider registry: [ops/fabrication/registry.yaml](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/ops/fabrication/registry.yaml) — verified provider capabilities, terms, quote pathways and approval controls.
 
+## Product repository visibility
+
+The product repository is public. Owner-authorized GitHub Actions run [46112664857](https://github.com/timerloggedout-spec/termux-monorepo/actions/runs/46112664857) verified repository ID 1475194740 and public visibility.
+
 ## Audience and challenge opportunities
 
 - [Audience and opportunity map](https://github.com/timerloggedout-spec/termux-monorepo/blob/master/docs/proposals/active/cell-the-living-machine/AUDIENCE_AND_OPPORTUNITY_MAP.yaml) links player/specialist segments, challenge profiles, game jams, hackathons, science education, visualization, research-data, AI/ML, accessibility, and open-source opportunities to the existing challenge coordinator.
