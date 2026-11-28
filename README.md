@@ -60,7 +60,7 @@ Project-linked pathways include AMD AI Academy and ROCm certification, AMD GPUOp
 
 ## Research and control
 
-- [Research Astute](https://github.com/Research-Astute/molecular-biology-research): reusable scientific research and source registry.
+- [Research Astute repository target](https://github.com/Research-Astute/molecular-biology-research): private reusable scientific research store; provisioning workflow is merged and awaiting its verified Actions receipt.
 - [Termux MonoRepo](https://github.com/timerloggedout-spec/termux-monorepo): project profile, development lanes, tool profiles, workflows, QA and orchestration.
 - [Search Astutely](https://github.com/search-astute-ly): search aggregation and result lineage; scientific endpoint verification remains active.
 - Scientific databases remain canonical upstream authorities.
